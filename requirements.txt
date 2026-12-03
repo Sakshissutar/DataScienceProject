@@ -6,6 +6,5 @@ scikit-learn
 catboost
 xgboost
 dill
-flask>=3.0
-gunicorn>=27.0
-# -e .
+flask
+gunicorn
